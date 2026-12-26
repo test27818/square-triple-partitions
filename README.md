@@ -1,40 +1,45 @@
-# 乘积加一为平方的三元分组
+# 乘积加一为完全平方数的三元分组
 
-*Partitions of the first 3n integers into triples with abc + 1 a square*
+**Partitions into Triples Whose Product Plus One Is a Perfect Square**
 
-**研究证明稿 · 2026 年 12 月 26 日**
+[English overview](README.en.md) · [主定理](THEOREM.md) · [完整分组与局部修复](09_partition.md) · [方法来源](METHODS.md) · [复核材料](REVIEW.md) · [有限证书](finite/README.md) · [v1.0.0](https://github.com/test27818/square-triple-partitions/releases/tag/v1.0.0)
 
-记 $`[N]=\{1,\ldots,N\}`$。把三个不同正整数 $`a,b,c`$ 称为合法组，如果 $`abc+1`$ 是完全平方数。$`M(N)`$ 表示两两不交的合法组的最大数目。
+给定 $`n\ge2`$，能否把 $`1,2,\ldots,3n`$ 全部分成 $`n`$ 组，每组三个不同的数 $`a,b,c`$，使 $`abc+1`$ 是完全平方数？
 
-本稿给出的渐近结论是，采用[列明的解析数论估计](REVIEW.md)，对所有充分大的正整数 $`n`$ 有
+例如 $`n=2`$ 时可取 $`\{1,3,5\}`$ 和 $`\{2,4,6\}`$。两个乘积加一分别是 $`16`$ 和 $`49`$。而 $`n=1`$ 时唯一候选只得到 $`7`$。
 
-```math
-M(3n)=n.
-```
+## 目前做到哪一步
 
-若 $`\mathcal N([N])`$ 计无序完整分组数，则沿 $`3\mid N`$ 还有
-
-```math
-\log\mathcal N([N])=(1/6+o(1))N\log N.
-```
-
-**适用范围。** 证明没有给出显式起点。它尚未解决“是否每个 $`n\ge2`$ 都成立”，也未经过外部同行评审或形式化验证。研究与写作使用了 AI 辅助。
-
-## 阅读顺序
-
-从[主定理与证明](THEOREM.md)开始。若只想检查最后的拼接，先读第 1、2 项。
-
-| 顺序 | 文稿 | 所回答的问题 |
+| 问题 | 本版结果 | 依据 |
 | --- | --- | --- |
-| 1 | [统一区间配平](08_uniform_balance.md) | 怎样让每个点的目标度数都能独立小幅变化？ |
-| 2 | [分层覆盖与计数](structural/01_halving.md) | 怎样把分数权重变成互不相交的完整分组？ |
-| 3 | [端点交换](01_routing.md)和[跨层搭档](structural/partners.md) | 怎样预留同一批数，允许末层出现不同的余集？ |
-| 4 | [近满覆盖](analytic/near-perfect.md)和[弱极限对偶检验](tensor/unbounded_dual.md) | 如何用素因子的对数权配平三种位置，排除非零极限？ |
-| 5 | [六素数构造](absorb/six_primes.md)和[三种重组](07_three_choices.md) | 怎样阻止稀疏的坏集堵住所有选择？ |
-| 6 | [对称三角权](referee/triangle_rows.md)和[附加点交数](bulk/triangle_sparse.md) | 怎样处理比固定对数负幂更稀疏的误差？ |
+| 充分大的整数 | 采用列明的解析估计，每个充分大的 $`n`$ 都可完全分组 | [定理与证明](THEOREM.md) |
+| 有限初段 | 从 2 到 50,000 逐例有证书，共 49,999 份完整分组 | [独立验算器与压缩文件](finite/README.md) |
+| 所有 $`n\ge2`$ | **仍未解决**。没有显式的渐近起点，无法断言这两段相接 | [证明边界](REVIEW.md) |
 
-[依赖与复核说明](REVIEW.md)列出外部论文、文中使用的具体估计、辅助证明与可重复的有限检查。各篇公式独立编号。文件编号沿用研究稿，本文只收录与充分大情形有关的论证。
+记 $`N=3n`$，$`M(N)`$ 为最多可选出的不交合法组数，$`\mathcal N([N])`$ 为完整分组数，组内和组间均不计次序。研究稿得到
 
-## 一个最小正例
+```math
+M(3n)=n\quad(n\ \text{充分大}),\qquad
+\log\mathcal N([N])=\left(\frac16+o(1)\right)N\log N .
+```
 
-当 $`n=2`$ 时，可取 $`\{1,3,5\}`$ 和 $`\{2,4,6\}`$。两个乘积分别加一得到 $`16`$ 与 $`49`$。当 $`n=1`$ 时，唯一候选的乘积加一为 $`7`$。
+**改动后能否沿用旧解？** 固定 $`0<\theta<1/2`$。先选定一份具有修复性质的完整分组，再在 $`[2N]`$ 内任意增删标签，也可指定互不相交的合法组。以 $`k`$ 记增删数加上指定组所含的标签数。若 $`k\le C N^\theta`$ 且新集合大小被 3 整除，[局部修复稿](referee/local_repair.md)给出只撤销 $`k N^{o(1)}`$ 个原组的上界。这里针对同一初始解的任意一次改动，不保证换出的新解仍可无限递推。
+
+## 怎样读证明
+
+1. **先看最后一步。** [统一配平](08_uniform_balance.md)让每个点的目标度数都可在一个区间内变化。[分层覆盖](structural/01_halving.md)利用这份余量逐层转成不交的整数分组，[交换路径](01_routing.md)接纳最后的余数。
+2. **再查配平的来源。** [近满覆盖](analytic/near-perfect.md)给出平均度估计。[弱极限检验](tensor/unbounded_dual.md)排除分散的对偶障碍。[六素数的三种重组](07_three_choices.md)和[对称三角形](referee/triangle_rows.md)分别控制两个密度范围的集中误差。
+3. **最后核对关键输入。** [复核索引](REVIEW.md)列出外部预印本的具体估计、独立重推、修订和复算脚本。[专题目录](INDEX.md)另列同余及实位模型、容量上下界和加强版。
+
+[从有限步平均到三元分组](METHODS.md)单独讨论 $`(1,6,21)/28`$ 的条件耦合与后缀预算，及上帝之数研究中实位、局部算术、张量积和原位构造在本题中的运用。文章列有四项 Zenodo 版本引用，并区分方法来源和证明依赖。
+
+## 重复验证
+
+使用 Python 3.10 或以上版本，无需第三方包。执行第一条命令即可运行仓库中的 20 个有限回归脚本。第二条还要求把 [Release](https://github.com/test27818/square-triple-partitions/releases/tag/v1.0.0) 的三个压缩附件原样放进 assets 目录。
+
+~~~sh
+python -B verify.py
+python -B verify.py --certificates assets
+~~~
+
+有限脚本检查参数、恒等式、局部核、反例和证书。渐近结果以[解析输入](REVIEW.md)成立为前提。文稿采用 AI 辅助研究和内部交叉复核，尚未经过外部同行评审或形式化证明验证。v1.0.0 固定这份研究稿及其证书，便于逐项复核。

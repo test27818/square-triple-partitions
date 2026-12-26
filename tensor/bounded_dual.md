@@ -27,7 +27,7 @@ $`\|G\|_1\ge\varepsilon n_I\|G\|_\infty`$ 的实向量，有
 
 则 $`\sum_{x\in I}|F_N(x)|=o(N)`$。这个更直接的消失陈述推出 (1)。否则可沿反例子列除以上确界，取 $`\eta\downarrow0`$，得满足 (2) 而绝对均值有正下界的向量。
 
-使用的计数输入为 [主族近满覆盖](../analytic/near-perfect.md)、[双大素的两个拆端](../bulk/double_large.md)、[双大素的整端](../analytic/large_center.md) 和 [奇偶传播](parity_propagation.md)。主族和双大素整端依赖 [替换引理](../analytic/replacement.md) 中所引的两份 2026 年预印本的中间估计。本篇第 2.2 节单独证明双小素数族中整端与中等素数端的相关估计。
+使用的计数输入为 [主族近满覆盖](../analytic/near-perfect.md)、[双大素的两个拆端](../bulk/double_large.md)、[双大素的整端](../analytic/large_center.md) 和 [奇偶传播](parity_propagation.md)。主族和双大素整端依赖 [替换引理](../analytic/replacement.md) 中所引的两份 2026 年预印本的中间估计。本篇第 2.2 节单独证明双小素数族中整端与中等素数端的相关估计，亦可参阅[双小素数稿](../absorb/odd_kernel.md)第 2.2 节。
 
 **适用边界。** (1) 不提供 $`\varepsilon=N^{-\delta}`$ 时的常数。它没有排除一范数质量集中在零密度标签集上的对偶障碍。
 

@@ -18,7 +18,7 @@
 
 **证明中最重的输入。** 使用 [大素数替换引理](replacement.md) 及其所列两份预印本中的中间估计，即 [OpenAI 的带标记行列式矩](https://github.com/openai/math/blob/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/preprints/The-Poisson-Dirichlet-Law-for-Prime-Predecessors-September-24-2026/paper.pdf) 和 [Hu、Lü、Wang、Wu 的固定移位推广](https://arxiv.org/pdf/2611.12756v1#page=11)。该附稿说明了如何处理原定理表述未包含的另一个因子和任意测试函数。此处以文献中的解析估计为输入，未独立复证整个长矩论证。其余素数输入只需固定模的素数定理、梅滕斯估计和[布伦–蒂奇马什不等式](https://arxiv.org/pdf/2404.01003#page=1)。
 
-下面分别给出实变量权、局部配平以及取整步骤。
+实变量权和取整步骤可与[显式比例稿](../bulk/bulk.md)对读。局部配平另见[有限环核查](../tensor/r1local.md)。
 
 ## 1　参数与度数目标
 

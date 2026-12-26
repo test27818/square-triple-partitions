@@ -1,0 +1,184 @@
+PASS absorb/verify_absorb.py
+Cultivation steps checked 50
+Uniform Markov inequalities checked through odd primes <= 201
+Cultivation identities checked 1550
+Odd density lower bounds 0.4568275014367671 0.5452854139406224 1.0021129153773893
+Odd local triples checked 988157
+Grid identities checked 81 and three legal interpretations
+Sieve identities checked 3375
+All finite consistency checks passed.
+PASS absorb/verify_roots.py
+Fourth-moment moduli 110 stabilizers 462055
+Fixed-column counts 19566 CRT Fourier-residue multisets 4560
+Special-linear matrices with joint uniform line tuples 21174
+Transported completion ratios 68265
+Signed lifts 50 primitive and 20 eliminated by pad collision
+Ordered pads 625 with valid tuples 36
+Exponent margins OK
+Exact finite checks passed.
+PASS analytic/verify.py
+local: 4 [] OK
+local: 16 [] OK
+local: 36 [3] OK
+local: 60 [3, 5] OK
+local: 60 [3] OK
+congruences (total, gcd=2, gcd>2): (9000, 1394, 2113)
+output classes (total, q divides p): (60, 10)
+marking (keys, multiplicity): (216, 238)
+PASS analytic/verify_minor.py
+raw, good, cross-bad, zero, primitive pads, bad pads: (22, 240, 17190, 176, 166, 74)
+Fourier identities (shifts, residues): (4, 43)
+PASS analytic/verify_large_center.py
+local triples: 27970
+center CRT (total, noncoprime p and q): (54000, 10260)
+mark extraction (keys, marks shared with p or c): (1103, 297)
+PASS bulk/operator_checks.py
+ghost adjoint identities: 6272 weighted bounds: 224
+edge adjoints with repeated indexed particles: 1008
+separated fresh-draw samples: {1: 151, 2: 144, -2: 144} possible line hits: 76800
+good lattices: 175 integer coordinates: 269339 projective lines: 8724
+shifted compression identities: 1599
+PASS bulk/path_checks.py
+s=+1, steps=2, paths=120, viable=120, reentries=72, negative=32, states=479, exact equality, value~0.09845761188
+s=-2, steps=2, paths=120, viable=120, reentries=72, negative=32, states=463, exact equality, value~0.09845761188
+s=+2, steps=2, paths=120, viable=120, reentries=72, negative=32, states=463, exact equality, value~0.09845761188
+s=+1, steps=4, paths=4812, viable=1630, reentries=1630, negative=280, states=6126, exact equality, value~0.1711942012
+s=-2, steps=4, paths=4608, viable=1780, reentries=1780, negative=292, states=7563, exact equality, value~0.1723760762
+s=+2, steps=4, paths=4608, viable=1780, reentries=1780, negative=292, states=7563, exact equality, value~0.1723760762
+PASS referee/check_final.py
+determinant tests, true target, zero: 6981 89 80
+counterexample without cross-primitivity: (11, 7, 53, 1494, 59, 854, 28)
+counterexample without pad-primitivity: (11, 7, 31, 287, 37, 153, 17)
+opposite pairing can share a prime: (11, 7, 53, 56, 59, 32)
+signed truncation tests: 78732
+rational exponent and rounding margins: passed
+X, number of edges, isolated labels: 3 0 [1, 2, 3]
+X, number of edges, isolated labels: 6 6 []
+X, number of edges, isolated labels: 20 117 []
+X, number of edges, isolated labels: 80 2070 []
+X, number of edges, isolated labels: 120 4283 []
+X, number of edges, isolated labels: 200 10705 []
+PASS referee/check_repair.py
+repairs, extra discarded components, new connector vertices, untouched subtrees: 867 8 305 720
+PASS referee/check_rows.py
+2-adic rows: exact for 2^2 through 2^7, both signs
+Odd prime powers: six exact tests for every root and both signs
+Divisibility reduction for solvable fibres: 109202
+PASS referee/check_external.py
+Composite frequencies and classes: three exact ranges, tolerance 1e-7
+h, D, T, total, nontrivial equal-left pairs: 1 119 115 6460 0
+h, D, T, total, nontrivial equal-left pairs: 1 200 190 31106 0
+h, D, T, total, nontrivial equal-left pairs: 1 360 312 154917 0
+h, D, T, total, nontrivial equal-left pairs: 3 350 304 36509 0
+h, D, T, total, nontrivial equal-left pairs: 5 403 367 39304 0
+h, D, T, total, nontrivial equal-left pairs: 3 201 200 6035 0
+h, D, T, total, nontrivial equal-left pairs: 1 360 350 170067 10
+h, D, T, total, nontrivial equal-left pairs: 3 360 120 13974 6
+PASS tensor/verify_coverage7.py
+Grid ranks 3 and 4, all 16 corners, real intervals OK
+Sieve bound 4.666118277087068e-13 and decay exponents OK
+Projection identities 4116 OK
+Shared-variable Cauchy inequality 4096 binary instances OK
+PASS tensor/verify_moment.py
+Prime identity and entire one-prime histories: 27688
+Forward and adjoint transfer masses including repeats: 16128
+Ghost deletion/creation adjoint masses including repeats: 806
+Performed flags and equality signs: 4096 cases {0: 1, 1: 15, 2: 85, 3: 225, 4: 274, 5: 120}
+PASS tensor/verify_parity.py
+modulus 4 all seven classes exact
+modulus 8 all seven classes exact
+modulus 16 all seven classes exact
+modulus 32 all seven classes exact
+modulus 64 all seven classes exact
+modulus 128 all seven classes exact
+PASS tensor/verify_r1local.py
+OK 4 states 32
+OK 8 states 256
+OK 12 states 576
+OK 16 states 2048
+OK 20 states 3200
+OK 28 states 9408
+OK 32 states 16384
+OK 36 states 15552
+OK 60 states 57600
+OK 84 states 169344
+OK 108 states 419904
+OK 120 states 460800
+OK 180 states 1555200
+OK 240 states 3686400
+PASS structural/audit.py
+parameter inequalities OK
+X=200 edges=524 positive=[]
+X=201 edges=532 positive=[]
+X=202 edges=531 positive=[]
+X=203 edges=545 positive=[(127, 160, 203), (192, 199, 203)]
+PASS tensor/verify_factor_array.py
+real 1 min mass numerator 12 over 12
+real 3 min mass numerator 4 over 324
+real 5 min mass numerator 4 over 1500
+real 9 min mass numerator 4 over 8748
+real 15 min mass numerator 4 over 40500
+real 41 min mass numerator 4 over 827052
+real 101 min mass numerator 4 over 12363612
+two-adic states [(1, 0), (1, 1), (1, 2), (-1, 0), (-1, 1), (-1, 2)] ordered support 54
+   1/4 1/16 1/16 1/2 1/16 1/16
+   1/8 1/24 1/24 1/8 1/6 1/2
+   1/8 1/24 5/24 1/8 1/2 0
+   1/2 1/16 1/16 1/4 1/16 1/16
+   1/8 1/6 1/2 1/8 1/24 1/24
+   1/8 1/2 0 1/8 1/24 5/24
+local 4 patterns 54 admissible lifts 768
+local 8 patterns 108 admissible lifts 24576
+local 3 patterns 30 admissible lifts 432
+local 9 patterns 66 admissible lifts 104976
+local 5 patterns 30 admissible lifts 9600
+local 7 patterns 30 admissible lifts 63504
+special 3 OK
+special 5 OK
+special 49 OK
+special 11 OK
+special 17 OK
+corrections 4 units 2
+corrections 12 units 4
+corrections 36 units 12
+corrections 64 units 32
+corrections 180 units 48
+corrections 420 units 96
+All checks passed.
+PASS referee/check.py
+Lifts: 60000
+2-adic blocks: exact match
+Local support cases: 160832
+Special-prime pair density maximum in tests: 3
+Rounding graph: connected for all test supports
+PASS bulk/excess_bound.py
+m=   4  I <= 0.0112726627496   E <= 0.0457730343918   coverage >= 0.8009573493706
+m=  32  I <= 0.0089583678140   E <= 0.0396015812302   coverage >= 0.8061375328534
+m= 512  I <= 0.0086590679619   E <= 0.0388034482913   coverage >= 0.8068074682736
+PASS referee/stress.py
+Descent and forced splitting (overlapping passes): {1: 865, 'split': 1431, -1: 632}
+Triple-sum collision: 4 3 44569786 11580
+Triple-sum collision: 5 5 858874532 148255
+Reversed leaf matching: half-depths 1 through 5
+Balanced re-splits checked: 106725
+Capacity product checks and two-whole re-splits: 27188 1090
+PASS tensor/verify_balanced.py
+1..88 by counting. At N=264 the forced count is 89
+single integer weight, minimum/maximum -90 68
+89 weight sums [-52]
+90 weight sums [-53]
+91 weight sums [-70]
+92 weight sums [-13]
+93 weight sums [-10]
+All 3933 admissible triples on [279] checked.
+94 126 isolated 281 through 378
+127 138 isolated 311 through 414
+139 139 isolated 361 through 417
+243 250 isolated 729 through 750
+balanced-140-1000.txt.gz OK, 488798 integer triples and arrays
+PASS finite/verify_ranges.py
+PASS n=2..20000, partitions=19999, new_triples=11055116, max_replaced=19435 at 19862, mean_replaced=551.811
+Verified every n from 2 to 20000 with 11055116 new square identities.
+PASS finite/verify_ranges.py --start 20001
+PASS n=20001..50000, partitions=30000, new_triples=27035379, max_replaced=47696 at 49694, mean_replaced=899.543
+Verified every n from 20001 to 50000 with 27035379 new square identities.
