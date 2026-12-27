@@ -4,6 +4,12 @@
 
 按证明中的作用编排。先读[充分大情形](THEOREM.md)可直接定位最短论证。研究过程中得到的独立下界、可选证明、受限模型与方法边界分别保留，均以各篇开头列明的前提为准。部分早期文稿仅说明该篇本身能达到的范围。目录名 referee 指内部审读资料。
 
+## 显式起点
+
+- [证明导读与精确界](effective/README.md) · [第 85 篇](effective/85_threshold.md)
+- [前置引理、内部审读与脚本目录](effective/INDEX.md)
+- [17 项复算入口](effective/verify.py) · [逐项输出](effective/CHECKS.txt)
+
 ## 主证明与加强结论
 
 - [充分大时的完整分组与计数](THEOREM.md)

@@ -1,0 +1,95 @@
+[01/17] checks/verify81.py
+OK: t>=100, 10<=K<=80, 22<=A0<=28, C-infinity<=35
+[02/17] checks/verify82.py
+row success lower and joint failure upper (units 1e-8) 612569 11419733
+slack, product, norm^2, minimal product, leaf, single^2 0.0045 15.374831820985346 346.15501303318126 0.00170659393576 202833.8468688086 11443140.926716736
+[03/17] checks/verify83.py
+one and three masses (*10^8, upper) 94205244 87072763
+weighted substitution * H, upper 13
+major arc constants OK
+[04/17] checks/verify84.py
+success, units 1e-10 3391966
+combined E 122727/25100 delta 797961/251000
+[05/17] checks/verify85.py
+negative mean factor < 18
+retained L1, lower in millionths 999871
+incompatible bounds 10991600 12577183
+negative mean factor < 8
+retained L1, lower in millionths 999948
+incompatible bounds 10709600 30244252
+[06/17] tensor/verify_line81.py
+Checked inverse congruences: 7344
+Rectangle, table and grid constants passed
+One-step bounds, including mixed rows and auxiliary terms, passed
+D0 = 37 w0 >= 1753/6250 C <= 1267/100
+D0 = 101/10 w0 >= 14347/50000 C <= 333/25
+D0 = 10 w0 >= 14351/50000 C <= 333/25
+D0 = 37 w0 >= 1783/6250 C <= 1219/100
+D0 = 10 w0 >= 181/625 C <= 327/25
+All finite checks passed.
+[07/17] analytic/fixed1004_check.py
+marks110: arithmetic parameters passed
+A0=22..28, high major and t=100.4 recovery thresholds passed
+A 1000 r upper in 1e-6 17745917 m lower 12577183 m upper 10991600
+A 1160 r upper in 1e-6 17768038 m lower 12577183 m upper 12495600
+[08/17] referee/sparse22.py
+t 100.4 sieve cost 0.09185985033986964 D 1.4869740205835889
+t 110.4 sieve cost 0.08909984589240881 D 1.4251150268214463
+dyadic square sum 2.763110098805147 coefficient 37.70674226455194
+major: A0=26 raw, tail power, inner combined 516 -96 -242
+common denominator tail and exceptional charges OK
+450 .001 direct 3.056 2.993 surplus 2.9406884991625e-07
+450 .0001 direct 3.064 3.001 surplus 2.759499999999e-08
+450 .00005 direct 3.070 3.006 surplus 6.59544385269e-09
+450 .00003 direct 3.085 3.020 surplus 8.14961939177e-09
+450 .00001 Z+ 3.056 2.993 surplus 2.83708281626e-09
+450 .000001 Z+ 3.070 3.006 surplus 3.7394999999e-10
+3000 .001 direct 3.097 3.030 surplus 3.5280198986285e-07
+3000 .0005 direct 3.104 3.037 surplus 5.682391364125e-08
+3000 .0003 direct 3.129 3.060 surplus 2.278499999999e-08
+3000 .00001 Z+ 3.097 3.030 surplus 4.24778178089e-09
+3000 .000005 Z+ 3.104 3.037 surplus 9.1902530604e-10
+[09/17] structural/check176.py
+168 OK
+10, 11: all listed rational checks passed
+171 OK 0.01619047619047619 0.980829253012
+block bound 144.0819387095086
+176 middle margin 3803/100000000000 3.803e-08
+176 h 55.1 r 17.745916785137364 norm 0.9998714644178059 bounds 10991600 12577183.109108208
+176 h 55 r 16.07178686041061 norm 0.9998586839141612 bounds 10963400 11380305.890610952
+[10/17] structural/check171.py
+10, 11: all listed rational checks passed
+171 OK 0.01619047619047619 0.980829253012
+[11/17] referee/review82.py
+bands, pricing, row parameters OK
+single success, joint failure outward at 1e-14 612569198000 11419732761144
+gap 0.0045 F-ratio 15.374831820985346 M^2 346.15501303318126 r-pair 0.00170659393576 cells 3 17 leaf 202833.8468688086 single^2 11443140.926716736
+independent 82 OK
+[12/17] referee/review8485.py
+gate, rank, widths and ratios checked
+success lower floor 1e-14 33919664502
+k E delta 13.1 4.889521912350598 3.1791274900398405
+k E delta 16.0 4.860637450199203 3.1502430278884463
+sieve, Schur, root, net 0.09185985033986964 1.4869561303035437 0.003985854721046103 2.2815e-08
+A, r, mass, upper, lower 1250 17.745916785137364 0.9998714644178059 10991600 12577183
+A, r, mass, upper, lower 3000 7.337422596728776 0.9999482738080853 10709600 30244252
+[13/17] analytic/marks100_check.py
+marks110: arithmetic parameters passed
+55 r upper in 0.001 units 16072 mass lower 11380305
+55.1 r upper in 0.001 units 17746 mass lower 12577183
+A0=22..28, high major and t=100.4 recovery thresholds passed
+[14/17] analytic/sieve100_check.py
+t = 100, h in [57.25,57.251] arithmetic endpoints passed
+[15/17] analytic/budget120_check.py
+prime and frequency thresholds passed
+common budget and walk passed
+1 rounds: lower 549663444 upper 369564000 tail ceiling 1415330 /10000
+2 rounds: lower 134667543 upper 83945000 tail ceiling 35343 /10000
+[16/17] analytic/scaling82_check.py
+I upper in 1e-8 42311036
+M^2 below 65029 /10000
+leaf product below 3737
+[17/17] tensor/verify_apply82.py
+Score lower 41709491/6275000
+292-band conditional substitution constants passed
+PASS: 17 finite checks. Analytic inputs require separate review.
